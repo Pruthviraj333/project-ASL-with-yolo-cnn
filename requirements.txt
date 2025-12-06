@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+opencv-python
+tensorflow>=2.11
+ultralytics>=8.0.0
+seaborn
+tqdm

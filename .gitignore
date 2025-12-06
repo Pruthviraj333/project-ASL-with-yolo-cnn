@@ -1,0 +1,86 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+
+# Raw dataset (do NOT upload)
+dataset_raw/
+
+# Large model files
+*.h5
+*.pt
+
+# System files
+Thumbs.db
+.DS_Store
+
+#yolo .pt model
+models/*.pt
+models/*.pthgit add .gitignore
+git commit -m "Update .gitignore to ignore datasets, venv, heavy weights" || echo "no changes to commit"
+models/*.weights
+
+# datasets (do NOT upload)
+dataset/
+dataset_raw/
+ASL_alphabet_train/
+ASL_alphabet_test/
+
+# virtual environment
+.venv/
+venv/
+
+# model weights
+models/*.pt
+models/*.pth
+models/*.weights
+models/*.ckpt
+
+# backups / large files
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+
+# system / IDE
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+# ignore datasets
+dataset/
+dataset_raw/
+ASL_alphabet_train/
+ASL_alphabet_test/
+
+# ignore virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# ignore large model weights
+models/*.pt
+models/*.pth
+models/*.weights
+models/*.ckpt
+
+# outputs you may keep (small)
+outputs/
+
+# OS / editor
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
